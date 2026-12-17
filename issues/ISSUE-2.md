@@ -1,6 +1,6 @@
 # #2 Practice health module
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #2" that changes this line)
 - Order: ord_step8_practice_1
 - Run: run_step8_practice_1
 - Remote: https://github.com/DanielBasaznew/vdh-step8-practice-20261217/issues/2
